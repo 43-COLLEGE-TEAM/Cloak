@@ -2,6 +2,18 @@
 
 安装包下载见 [README 下载区](README.md#下载)；GitHub 历史发布页（可能滞后于客户端更新）见 [43-COLLEGE-TEAM/Cloak Releases](https://github.com/43-COLLEGE-TEAM/Cloak/releases)。
 
+## v0.1.117
+
+发布日期：2026-12-04
+
+- 新增任务编排（Beta），可让多个智能体协作完成任务。
+- 个人工作区新增 Antigravity CLI，可使用 Google 账号或 Cloak 模型服务开始对话。
+- 新增 43Lens AI 视频制作工作台，可和 AI 一起写脚本、做分镜和管理素材。
+- 支持从已完成的回复分支到新聊天，并保留截至该回复的聊天记录。
+- 改善已有会话的恢复体验，并优化模型选择和聊天操作。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
 ## v0.1.114
 
 发布日期：2026-11-22
