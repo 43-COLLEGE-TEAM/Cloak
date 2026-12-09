@@ -2,6 +2,16 @@
 
 安装包下载见 [README 下载区](README.md#下载)；GitHub 历史发布页（可能滞后于客户端更新）见 [43-COLLEGE-TEAM/Cloak Releases](https://github.com/43-COLLEGE-TEAM/Cloak/releases)。
 
+## v0.1.118
+
+发布日期：2026-12-07
+
+- 优化聊天输入栏，使用支持的云购模型时可直接调整思考强度。
+- 修复 Claude Code 切回本地模型的问题，并优化模型菜单显示。
+- 改善旧会话的恢复和续聊，发送失败时的提示更清楚。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
 ## v0.1.117
 
 发布日期：2026-12-04

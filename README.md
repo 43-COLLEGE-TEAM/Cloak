@@ -6,7 +6,7 @@
 
 **面向个人与团队的 AI 工作台**
 
-[![版本](https://img.shields.io/badge/版本-0.1.117-blue)](#下载)
+[![版本](https://img.shields.io/badge/版本-0.1.118-blue)](#下载)
 [![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](#下载)
 
 Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件处理和团队工作区协作。
@@ -58,7 +58,7 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 ## 下载
 
-> 当前桌面版本：**0.1.117**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
+> 当前桌面版本：**0.1.118**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
 
 首次安装只需选择与你电脑对应的安装包。已安装用户需要更新时，按客户端提示处理。
 
@@ -66,8 +66,8 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 | 系统 | 下载 |
 |------|------|
-| Windows | [下载安装包（v0.1.117）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.117/Cloak_0.1.117_x64-setup.exe) |
-| macOS（M 系列芯片）| [下载安装包（v0.1.117）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.117/Cloak_0.1.117_aarch64.dmg) |
+| Windows | [下载安装包（v0.1.118）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.118/Cloak_0.1.118_x64-setup.exe) |
+| macOS（M 系列芯片）| [下载安装包（v0.1.118）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.118/Cloak_0.1.118_aarch64.dmg) |
 | macOS（Intel 芯片）| [下载安装包（v0.1.86）](https://qn.oss.43consult.com/cloak/release/v0.1.86/Cloak_0.1.86_x64.dmg) |
 | Linux AppImage | [下载 AppImage（v0.1.89）](https://qn.oss.43consult.com/cloak/release/v0.1.89/Cloak_0.1.89_amd64.AppImage) |
 | Android | [下载 APK（飞书附件）](https://vcnfaf5fobac.feishu.cn/wiki/RFNLwQ0NDivpR1kCSPkcE7tZnZf#doxcnOqednflcqstUJsrkaWtiOc) |
@@ -206,6 +206,8 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 
 - **添加文件**：需要 AI 看文件时，再把文件拖进对话框；文字对话可直接发送。
 - **发送快捷键**：在**设置 → 语音与输入**选择 `Enter` 或 `Ctrl / Command + Enter`，也可保持默认。
+
+使用支持的云购模型时，可在聊天输入栏的模型名称左侧调整**思考强度**。可选档位随模型而异。
 
 不同话题可以分别新建任务。任务进度会在支持该能力的对话中显示；AI 处理期间，可以编辑排队中的输入或补充当前任务。个人对话和团队群聊中的消息可以复制，自己的消息还可以编辑后重新发送。
 
@@ -361,6 +363,12 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 
 这里只展示最近 3 次更新，完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+**v0.1.118**
+
+- 优化聊天输入栏，使用支持的云购模型时可直接调整思考强度。
+- 修复 Claude Code 切回本地模型的问题，并优化模型菜单显示。
+- 改善旧会话的恢复和续聊，发送失败时的提示更清楚。
+
 **v0.1.117**
 
 - 新增任务编排（Beta），可让多个智能体协作完成任务。
@@ -374,11 +382,6 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 - 使用 Cloak 模型服务时，可分别为 Claude Code 和 Codex 选择自动模式或指定默认子模型，也可以请 Cloak 管家在对话中更改。
 - 网络不稳时会显示对话重试进度和恢复提示，自动重试失败后可在聊天中手动重试。
 - 修复 Windows 上新会话发送首条消息时可能闪退的问题，并统一聊天与设置里显示的更新进度。
-
-**v0.1.113**（macOS M 系列）
-
-- 使用 Cloak 模型服务时，可分别为 Claude Code 和 Codex 选择自动模式或指定默认子模型，也可以请 Cloak 管家在对话中更改。
-- 网络不稳时会显示对话重试进度和恢复提示，自动重试失败后可在聊天中手动重试。
 
 ---
 
