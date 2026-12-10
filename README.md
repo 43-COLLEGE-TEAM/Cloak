@@ -6,7 +6,7 @@
 
 **面向个人与团队的 AI 工作台**
 
-[![版本](https://img.shields.io/badge/版本-0.1.118-blue)](#下载)
+[![版本](https://img.shields.io/badge/版本-0.1.119-blue)](#下载)
 [![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](#下载)
 
 Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件处理和团队工作区协作。
@@ -58,7 +58,7 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 ## 下载
 
-> 当前桌面版本：**0.1.118**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
+> 当前桌面版本：**0.1.119**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
 
 首次安装只需选择与你电脑对应的安装包。已安装用户需要更新时，按客户端提示处理。
 
@@ -66,8 +66,8 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 | 系统 | 下载 |
 |------|------|
-| Windows | [下载安装包（v0.1.118）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.118/Cloak_0.1.118_x64-setup.exe) |
-| macOS（M 系列芯片）| [下载安装包（v0.1.118）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.118/Cloak_0.1.118_aarch64.dmg) |
+| Windows | [下载安装包（v0.1.119）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.119/Cloak_0.1.119_x64-setup.exe) |
+| macOS（M 系列芯片）| [下载安装包（v0.1.119）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.119/Cloak_0.1.119_aarch64.dmg) |
 | macOS（Intel 芯片）| [下载安装包（v0.1.86）](https://qn.oss.43consult.com/cloak/release/v0.1.86/Cloak_0.1.86_x64.dmg) |
 | Linux AppImage | [下载 AppImage（v0.1.89）](https://qn.oss.43consult.com/cloak/release/v0.1.89/Cloak_0.1.89_amd64.AppImage) |
 | Android | [下载 APK（飞书附件）](https://vcnfaf5fobac.feishu.cn/wiki/RFNLwQ0NDivpR1kCSPkcE7tZnZf#doxcnOqednflcqstUJsrkaWtiOc) |
@@ -316,7 +316,7 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 - 🔗 **办公工具连接**：在**设置 → 工具与连接 → 工具管理**连接飞书、企业微信和钉钉，用对话处理已授权的日程、文档和待办等工作；本机聊天输入栏可快捷启用或暂停工具，实际可用内容以账号和组织授权为准。
 - 🤖 **模型选择**：团队工作区使用组织配置的模型；个人用户可选择云购模型、自有 API 或 Anthropic、OpenAI、Google 账号。云购模型卡片展示更完整的价格信息，模型列表下方还可查看图片、视频与语音费用。模型配置会标注输入能力，每个会话也会记住当前选择；云购 Claude 模型可按需开关 **1M 上下文**。Cloak 模型服务和自有 API 的连接方式可在**设置 → 账号与安全 → 网络连接**中调整。
 - 🛠️ **Agent 选择**：可在 Claude Code 和 Codex 之间切换，并按需调整操作权限。Windows 和 macOS M 系列的个人工作区还可选择 Antigravity CLI，使用 Google 账号或 Cloak 模型服务。所需环境随 Cloak 更新并在启动时准备。可在**设置 → 系统与数据**查看准备状态，并在**诊断**中重新检查环境。
-- 🔌 **MCP 服务管理**：需要连接外部工具时，可在**设置 → 工具与连接 → MCP 管理**中管理 MCP 服务，同一服务可供 Claude Code 和 Codex 使用，并分别控制开关；聊天中的工具活动会分组展示，MCP 工具调用仍可集中查看，长任务过程更容易跟进。
+- 🔌 **MCP 服务管理**：需要连接外部工具时，可在**设置 → 工具与连接 → MCP 管理**中管理 MCP 服务，同一服务可供 Claude Code、Codex 和 Antigravity CLI 使用，并分别控制开关；聊天中的工具活动会分组展示，MCP 工具调用仍可集中查看，长任务过程更容易跟进。
 - 🖥️ **Computer Use（测试）**：需要 AI 查看屏幕并操作电脑时，再到**设置 → 工具与连接**中开启并完成授权后，新建的 Claude Code 和 Codex 会话可以查看屏幕并操作电脑；目前支持 Windows 和搭载 Apple 芯片、运行 macOS 14 及以上版本的 Mac。
 - 🌐 **Browser Use**：需要处理网页任务时，再到**设置 → 工具与连接**中开启 **Browser Skill**，安装并连接 Chrome 或 Edge 扩展后，让 AI 沿用已有标签页和登录状态处理网页任务。
 - 📬 **系统信箱**：登录后可集中查看公告与通知，筛选未读消息、标记已读或清除消息。
@@ -363,6 +363,12 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 
 这里只展示最近 3 次更新，完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+**v0.1.119**
+
+- 优化网络连接体验。
+- 修复旧会话续聊时的部分问题。
+- MCP 服务支持为 Antigravity CLI 单独控制开关。
+
 **v0.1.118**
 
 - 优化聊天输入栏，使用支持的云购模型时可直接调整思考强度。
@@ -376,12 +382,6 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 - 新增 43Lens AI 视频制作工作台，可和 AI 一起写脚本、做分镜和管理素材。
 - 支持从已完成的回复分支到新聊天，并保留截至该回复的聊天记录。
 - 改善已有会话的恢复体验，并优化模型选择和聊天操作。
-
-**v0.1.114**
-
-- 使用 Cloak 模型服务时，可分别为 Claude Code 和 Codex 选择自动模式或指定默认子模型，也可以请 Cloak 管家在对话中更改。
-- 网络不稳时会显示对话重试进度和恢复提示，自动重试失败后可在聊天中手动重试。
-- 修复 Windows 上新会话发送首条消息时可能闪退的问题，并统一聊天与设置里显示的更新进度。
 
 ---
 
@@ -457,9 +457,9 @@ A：先等待启动准备完成；如有异常，可在**设置 → 系统与数
 
 A：在 Windows 或 macOS M 系列的个人工作区，从聊天输入区选择 **Antigravity CLI**。可使用 Cloak 模型服务，也可在**设置 → 常规 → 方式三 · 账号登录**中选择 **Google** 并按提示登录。发送前需按界面提示将当前会话设为**完全访问**。
 
-**Q：Claude Code 和 Codex 可以使用同一个 MCP 服务吗？**
+**Q：Claude Code、Codex 和 Antigravity CLI 可以使用同一个 MCP 服务吗？**
 
-A：可以。在**设置 → 工具与连接 → MCP 管理**中管理 MCP 服务，两者共用服务配置，开关可分别控制。修改配置会影响后续连接；Codex 会在下一次空闲发送时应用更改。
+A：可以。在**设置 → 工具与连接 → MCP 管理**中管理 MCP 服务，三者共用服务配置，开关可分别控制。修改配置会影响后续连接；Codex 会在下一次空闲发送时应用更改。
 
 **Q：怎样开启 Computer Use？为什么开关不可用？**
 
