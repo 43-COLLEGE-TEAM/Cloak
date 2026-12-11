@@ -2,6 +2,16 @@
 
 安装包下载见 [README 下载区](README.md#下载)；GitHub 历史发布页（可能滞后于客户端更新）见 [43-COLLEGE-TEAM/Cloak Releases](https://github.com/43-COLLEGE-TEAM/Cloak/releases)。
 
+## v0.1.120
+
+发布日期：2026-12-10
+
+- 可在工具管理中按需开启自动剪辑工作台和 43 Lens，用于视频剪辑和分镜制作。
+- 新增多款多模态模型。
+- 优化使用体验，修复部分问题。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
 ## v0.1.119
 
 发布日期：2026-12-10
