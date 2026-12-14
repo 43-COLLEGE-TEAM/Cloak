@@ -6,7 +6,7 @@
 
 **面向个人与团队的 AI 工作台**
 
-[![版本](https://img.shields.io/badge/版本-0.1.120-blue)](#下载)
+[![版本](https://img.shields.io/badge/版本-0.1.122-blue)](#下载)
 [![平台](https://img.shields.io/badge/平台-Windows%20%7C%20macOS%20%7C%20Linux-lightgrey)](#下载)
 
 Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件处理和团队工作区协作。
@@ -58,7 +58,7 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 ## 下载
 
-> 当前桌面版本：**0.1.120**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
+> 当前桌面版本：**0.1.122**（Windows、macOS M 系列）；**0.1.86**（macOS Intel）；**0.1.89**（Linux AppImage）。Android 安装包见下方飞书附件。
 
 首次安装只需选择与你电脑对应的安装包。已安装用户需要更新时，按客户端提示处理。
 
@@ -66,8 +66,8 @@ Cloak 是面向个人与团队的桌面端 AI 工作台，支持对话、文件�
 
 | 系统 | 下载 |
 |------|------|
-| Windows | [下载安装包（v0.1.120）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.120/Cloak_0.1.120_x64-setup.exe) |
-| macOS（M 系列芯片）| [下载安装包（v0.1.120）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.120/Cloak_0.1.120_aarch64.dmg) |
+| Windows | [下载安装包（v0.1.122）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.122/Cloak_0.1.122_x64-setup.exe) |
+| macOS（M 系列芯片）| [下载安装包（v0.1.122）](https://7n.cdn.43cloak.cn/cloak/release/v0.1.122/Cloak_0.1.122_aarch64.dmg) |
 | macOS（Intel 芯片）| [下载安装包（v0.1.86）](https://qn.oss.43consult.com/cloak/release/v0.1.86/Cloak_0.1.86_x64.dmg) |
 | Linux AppImage | [下载 AppImage（v0.1.89）](https://qn.oss.43consult.com/cloak/release/v0.1.89/Cloak_0.1.89_amd64.AppImage) |
 | Android | [下载 APK（飞书附件）](https://vcnfaf5fobac.feishu.cn/wiki/RFNLwQ0NDivpR1kCSPkcE7tZnZf#doxcnOqednflcqstUJsrkaWtiOc) |
@@ -363,23 +363,19 @@ Claude Code 已随 Cloak 一起提供，启动时会自动准备运行环境。�
 
 这里只展示最近 3 次更新，完整记录见 [CHANGELOG.md](CHANGELOG.md)。
 
+**v0.1.122**
+
+- 升级内置的 Claude Code、Codex 和 Antigravity CLI，提升整体稳定性。
+
+**v0.1.121**
+
+- 优化使用体验，修复部分问题。
+
 **v0.1.120**
 
 - 可在工具管理中按需开启自动剪辑工作台和 43 Lens，用于视频剪辑和分镜制作。
 - 新增多款多模态模型。
 - 优化使用体验，修复部分问题。
-
-**v0.1.119**
-
-- 优化网络连接体验。
-- 修复旧会话续聊时的部分问题。
-- MCP 服务支持为 Antigravity CLI 单独控制开关。
-
-**v0.1.118**
-
-- 优化聊天输入栏，使用支持的云购模型时可直接调整思考强度。
-- 修复 Claude Code 切回本地模型的问题，并优化模型菜单显示。
-- 改善旧会话的恢复和续聊，发送失败时的提示更清楚。
 
 ---
 

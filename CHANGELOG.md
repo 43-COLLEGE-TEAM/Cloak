@@ -2,6 +2,22 @@
 
 安装包下载见 [README 下载区](README.md#下载)；GitHub 历史发布页（可能滞后于客户端更新）见 [43-COLLEGE-TEAM/Cloak Releases](https://github.com/43-COLLEGE-TEAM/Cloak/releases)。
 
+## v0.1.122
+
+发布日期：2026-12-13
+
+- 升级内置的 Claude Code、Codex 和 Antigravity CLI，提升整体稳定性。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
+## v0.1.121
+
+发布日期：2026-12-12
+
+- 优化使用体验，修复部分问题。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
 ## v0.1.120
 
 发布日期：2026-12-10
