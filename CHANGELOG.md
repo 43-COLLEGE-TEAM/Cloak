@@ -2,6 +2,16 @@
 
 安装包下载见 [README 下载区](README.md#下载)；GitHub 历史发布页（可能滞后于客户端更新）见 [43-COLLEGE-TEAM/Cloak Releases](https://github.com/43-COLLEGE-TEAM/Cloak/releases)。
 
+## v0.1.123
+
+发布日期：2026-12-15
+
+- 新建或恢复会话时，助手会沿用你设置的回答语言，并加载已启用的飞书、企业微信和钉钉工具。
+- 修复部分提问卡片无法提交或跳过的问题。提交失败时会保留已选答案，方便重试。
+- 在同一条消息中请求生成图片和视频时，图片生成后仍可按原编号选择视频模型。
+
+本次更新面向 Windows 和 macOS M 系列；macOS Intel 保留 v0.1.86，Linux AppImage 保留 v0.1.89。
+
 ## v0.1.122
 
 发布日期：2026-12-13
